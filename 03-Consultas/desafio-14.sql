@@ -7,5 +7,5 @@
 SELECT nome_produto,
 preco AS valor_produto
 FROM produtos
-WHERE preco >= 800 
+WHERE preco NOT BETWEEN 100 AND 800 
 ORDER BY preco DESC;
