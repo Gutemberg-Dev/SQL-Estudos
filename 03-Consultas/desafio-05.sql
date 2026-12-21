@@ -4,4 +4,4 @@
 
 --Conceitos utilizados: SELECT e FROM.
 
-SELECT * FROM categorias;
+SELECT * FROM categoria;
