@@ -10,4 +10,4 @@ cidade AS cidade_do_cliente
 FROM clientes
 JOIN vendas
 ON clientes.id_clientes = vendas.id_cliente
-WHERE cidade ='BELO HORIZONTE';
+WHERE cidade ='Belo Horizonte';
