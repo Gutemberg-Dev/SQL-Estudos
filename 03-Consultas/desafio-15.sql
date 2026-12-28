@@ -10,5 +10,5 @@ preco AS preco
 FROM produtos
 JOIN categoria
 ON produtos.id_categoria = categoria.id_categoria
-WHERE nome_categoria = 'Informatica'
+WHERE nome_categoria = 'Informática'
 ORDER BY preco ASC;
