@@ -4,11 +4,17 @@
 
 --Conceitos utilizados: SELECT, FROM, JOIN, COUNT, GROUP BY, ORDER BY e LIMIT.
 
-SELECT nome AS nome_cliente,
-COUNT(id_venda) AS quantidade_de_compras
-FROM clientes
-JOIN vendas
-ON clientes.id_clientes = vendas.id_cliente
-GROUP BY nome
-ORDER BY quantidade_de_compras DESC
-LIMIT 1;
+SELECT c.nome AS nome_cliente,
+       COUNT(v.id_venda) AS quantidade_de_compras
+FROM clientes AS c
+JOIN vendas AS v
+  ON c.id_clientes = v.id_cliente
+GROUP BY c.id_clientes, c.nome
+HAVING COUNT(v.id_venda) = (
+    SELECT MAX(total)
+    FROM (
+        SELECT COUNT(*) AS total
+        FROM vendas
+        GROUP BY id_cliente
+    ) AS compras_por_cliente
+);
