@@ -2,7 +2,7 @@
 
 --OBJETIVO: Qual cliente realizou a maior quantidade de compras?
 
---Conceitos utilizados: SELECT, FROM, JOIN, COUNT, GROUP BY, ORDER BY e LIMIT.
+--Conceitos utilizados: SELECT, FROM, JOIN, ON, COUNT, GROUP BY, HAVING, MAX e subconsulta.
 
 SELECT c.nome AS nome_cliente,
        COUNT(v.id_venda) AS quantidade_de_compras
