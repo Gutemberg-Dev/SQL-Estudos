@@ -6,7 +6,7 @@
 
 SELECT nome AS nome_clientes,
 nome_produto AS produto_comprado,
-quantidade AS quantidae_comprada
+quantidade AS quantidade_comprado
 FROM clientes
 JOIN vendas
 ON clientes.id_clientes =  vendas.id_cliente
