@@ -198,7 +198,7 @@ com o objetivo de aplicar os conceitos estudados em SQL.
 
 **OBJETIVO: Qual cliente realizou a maior quantidade de compras?**
 
-**Conceitos utilizados: SELECT, FROM, JOIN, COUNT, GROUP BY, ORDER BY e LIMIT.**
+**Conceitos utilizados: SELECT, FROM, JOIN, ON, COUNT, GROUP BY, HAVING, MAX e subconsulta.**
 
 [desafio-17.sql](03-Consultas/desafio-17.sql)
 
