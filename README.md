@@ -1,4 +1,4 @@
-# SQL-Estudos
+# SQL-Estudos: Modelagem de Banco de Dados e Análise de Vendas (MySQL)
 
 Projeto desenvolvido durante meus estudos de SQL utilizando MySQL.
 
